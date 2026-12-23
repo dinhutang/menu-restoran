@@ -54,7 +54,7 @@ restoran = [
         "id": 1,
         "nama": "Restoran Seri Makanan",
         "lokasi": "Johor Bahru, Johor",
-        "telefon": "+6012 345 6789",
+        "telefon": "+60137254042",
         "gambar_logo": "",
         "menu": [
             {"nama": "Nasi Lemak", "harga": 3.50, "gambar": ""},
